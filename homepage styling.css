@@ -1,0 +1,633 @@
+body{
+    background-color: black;
+}
+
+
+
+header{
+    border-bottom: 1px solid white;
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    top: 0;
+    background-color: black;
+    text-align: left;
+
+    
+    padding: 6px 0;
+}
+
+.link-home{
+    margin-right: 10px;
+    margin-left: 10px;
+} 
+
+.link-home h3{
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: left;
+    font-size: 30px;
+    padding-left: 30px;
+
+    
+    margin: 0;
+    line-height: 1.2;
+}
+
+
+
+.menu{
+    display: flex;
+}
+
+
+
+.video-box {
+    position: relative;
+    width: 30%;
+    margin-left: 30px;
+    height: 300px;             
+    margin-top: 100px;
+    overflow: hidden;          
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.video-box:hover{
+    transform: scale(0.85);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.video-box-hobbies{
+    position: relative;
+    width: 30%;
+    margin-left: 30px;
+    height: 300px;             
+    margin-top: 100px;
+    overflow: hidden;          
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.video-box-hobbies:hover{
+    transform: scale(0.85);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.projects-box{
+    position: relative;
+    width: 30%;
+    margin-left: 30px;
+    height: 300px;             
+    margin-top: 100px;
+    overflow: hidden;          
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.projects-box:hover{
+    transform: scale(0.85);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+
+
+.video-bg,
+.video-hobbies-bg,
+.video-projects-bg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+
+
+.video-box-content,
+.hobbies-box-content,
+.projects-box-content{
+    position: relative;
+    z-index: 1;                 
+    color: white;               
+    padding: 30px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+.education-gallery {
+    padding: 80px 40px;
+    background: black; 
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+.education-gallery h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.edu-card {
+    background: white;
+    color: black;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+
+.edu-card img {
+    height: 60px;
+    margin-bottom: 20px;
+    filter: grayscale(100%);
+}
+
+.edu-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.edu-card p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.edu-card span {
+    display: block;
+    margin-top: 15px;
+    font-size: 13px;
+    opacity: 0.6;
+}
+
+
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+.edu-logo,
+.edu-title,
+.education,
+.time {
+    transition: transform 0.15s ease-out;
+    will-change: transform;
+}
+
+
+
+.underlined {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+}
+
+.underlined::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #7f5af0, #2cb67d);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.underlined:hover::after {
+    transform: scaleX(1);
+}
+
+
+
+.academic-gallery{
+    text-align: center;
+}
+
+.about-heading{
+    padding-top: 20px;
+    text-align: center;
+}
+
+.about-heading h2{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 36px;
+}
+
+.about-para{
+    text-align: center;
+}
+
+.about-para p{
+    color: white;
+}
+/* ---------- HEADER LAYOUT FIX ---------- */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ---------- CONTACT SECTION ---------- */
+.contact ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+}
+
+/* Contact text */
+.contact li {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+
+.linkedin,
+.gmail {
+    width: 25px;          
+    height: 25px;
+    cursor: pointer;
+    opacity: 0.85;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    filter: invert(1);    
+}
+
+
+.linkedin:hover,
+.gmail:hover {
+    transform: scale(1.5);
+    opacity: 1;
+}
+
+.contact ul {
+    margin-right: 40px;   
+}
+
+
+.contact li {
+    font-size: 18px;     
+}
+.trivia-section {
+    padding: 80px 40px;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+.trivia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.trivia-card {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.trivia-card:hover {
+    transform: scale(1.03);
+}
+
+
+.trivia-card .options {
+    display: none;
+}
+
+
+.trivia-card.active {
+    grid-column: span 2;
+}
+
+.trivia-card.active .options {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 12px;
+}
+
+
+.options button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    background: #f0f0f0;
+    transition: background 0.2s ease;
+}
+
+
+.trivia-option.correct {
+    background: rgba(0, 200, 0, 0.25);
+}
+
+.trivia-option.wrong {
+    background: rgba(200, 0, 0, 0.25);
+}
+
+.trivia-section {
+    padding: 80px 40px;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+
+.trivia-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 900px;
+    margin: auto;
+}
+.trivia-grid:hover {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 900px;
+    margin: auto;
+    
+}
+
+
+
+.trivia-item {
+    background: white;
+    color: black;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.trivia-item:hover{
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+
+
+.trivia-question {
+    padding: 18px 24px;
+    cursor: pointer;
+    font-size: 18px;
+    background: #f7f7f7;
+    transition: background 0.2s ease;
+}
+
+.trivia-question:hover {
+    background: #ececec;
+    
+}
+
+
+.trivia-options {
+    max-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 24px;
+    transition: max-height 0.35s ease, padding 0.35s ease;
+}
+
+
+.trivia-item.active .trivia-options {
+    max-height: 300px;
+    padding: 20px 24px 24px;
+}
+
+
+.trivia-option {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #f0f0f0;
+    font-family: inherit;
+    text-align: left;
+    transition: background 0.2s ease;
+}
+
+
+.trivia-option.correct {
+    background: rgba(0, 200, 0, 0.25);
+}
+
+.trivia-option.wrong {
+    background: rgba(200, 0, 0, 0.25);
+}
+.trivia-heading{
+    text-align: center;
+}
+
+.trivia-question {
+    position: relative;
+    padding-right: 50px; 
+}
+
+
+.trivia-question::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    font-weight: 100;
+    color: #2cb67d; 
+    transition: transform 0.3s ease;
+}
+
+
+.trivia-item.active .trivia-question::after {
+    transform: translateY(-50%) rotate(45deg);
+}
+.image-footer {
+    width: 100%;
+    height: 300px;             
+    overflow: hidden;
+    margin-top: 120px;          
+}
+
+.image-footer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          
+    display: block;
+}
+html {
+    scroll-behavior: smooth;
+}
+.video-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+.hero-orbit-section {
+    background: #f3f3f3;
+    padding: 80px 8%;
+}
+
+.hero-orbit-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* LEFT SIDE */
+.hero-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.orbit-container {
+    --container-size: 320px;
+    --icon-size: 45px;
+
+    position: relative;
+    width: var(--container-size);
+    height: var(--container-size);
+}
+
+
+
+.profile-pic {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200px;
+    height: 200px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    overflow: hidden;
+    z-index: 2;
+    background: white;
+    box-shadow: 0 0 25px rgba(0,0,0,0.15);
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.orbit {
+    position: absolute;
+    top: 1%;
+    left: 1%;
+    width: var(--container-size);
+    height: var(--container-size);
+    transform: translate(-50%, -50%);
+    animation: spin 22s linear infinite;
+    transform-origin: center;
+    
+}
+
+
+
+.orbit span {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: var(--icon-size);
+    height: var(--icon-size);
+
+    /* Center the icon itself */
+    transform:
+        translateX(-50%)
+        rotate(calc(360deg / 6 * var(--i)));
+
+    /* TRUE center of rotation */
+    transform-origin:
+        center
+        calc(
+            (var(--container-size) / 2)
+            - (var(--icon-size) / 2)
+            + 20px
+        );
+}
+
+
+
+
+
+.orbit img {
+    width: 100%;
+    height: 100%;
+}
+
+/* RIGHT SIDE TEXT */
+.hero-right {
+    flex: 1.2;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-right h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.hero-sub {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Animation */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+
+
+
+
+
